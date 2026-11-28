@@ -3,7 +3,7 @@
   "name": "untitled-honor-background",
   "kind": "honor_background",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T05:45:42.553532+00:00",
+  "updatedAt": "2026-11-28T07:32:14.322638+00:00",
   "bundleCount": 52,
   "fileCount": 104,
   "totalBytes": 2498067,
@@ -840,5 +840,320 @@
       "width": 180,
       "height": 80
     }
-  ]
+  ],
+  "bundles": [
+    {
+      "bundleName": "honor_background/honor_bg_style_01_01",
+      "path": "bundles/honor_background/honor_bg_style_01_01",
+      "sha256": "08045cc60080fc5d203e07c0b0bab71d7f090deaf4ab362c87bf13fd35c84d02",
+      "size": 15212
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_02",
+      "path": "bundles/honor_background/honor_bg_style_01_02",
+      "sha256": "9160b9551a5fab2af058d480608a9fe943bb5a3017f2718a1902efeee02379a3",
+      "size": 17286
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_03",
+      "path": "bundles/honor_background/honor_bg_style_01_03",
+      "sha256": "355b309cbc9d853125e75614cd1ae89a1c99bd6b7dde885020b8c24167390aaf",
+      "size": 16327
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_04",
+      "path": "bundles/honor_background/honor_bg_style_01_04",
+      "sha256": "2e7c74408ef099f1b684a5a1f7748cba695421670ed2f9c9f98ebfed1b307fb7",
+      "size": 15843
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_05",
+      "path": "bundles/honor_background/honor_bg_style_01_05",
+      "sha256": "0a4cd3fcd5d315b18e362b3d621c0ccc0791549b559d348db68e6826a6337ff8",
+      "size": 14839
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_06",
+      "path": "bundles/honor_background/honor_bg_style_01_06",
+      "sha256": "ef689307fbdd3780738ca34a5e4ac05c11f6da66dc17f279eccb01440c7cb26d",
+      "size": 13995
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_07",
+      "path": "bundles/honor_background/honor_bg_style_01_07",
+      "sha256": "415b4098fc0f07d830d2aebdfe6be6b0d408fca4afe9cd83dd6e8a9692a4b5a0",
+      "size": 15468
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_08",
+      "path": "bundles/honor_background/honor_bg_style_01_08",
+      "sha256": "7a165677f0f639d64ec026348d36ef3cfa7a208804f0c0bb5f2056b02ca5fc6a",
+      "size": 14918
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_09",
+      "path": "bundles/honor_background/honor_bg_style_01_09",
+      "sha256": "b6869504efa6ca9fe6768b33928aedb46a9d42ac3c81d0a19a998d644f1c8fbc",
+      "size": 12436
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_10",
+      "path": "bundles/honor_background/honor_bg_style_01_10",
+      "sha256": "24cbef394d6adbe8bf7256c4eff35bcd1e4c1e56f90d8039b631d4dcbf4dd3f8",
+      "size": 12559
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_11",
+      "path": "bundles/honor_background/honor_bg_style_01_11",
+      "sha256": "767624f16b9cf0ef9a2793bdb2f78fa52874d9be787745160e7e8875b56aa807",
+      "size": 15099
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_12",
+      "path": "bundles/honor_background/honor_bg_style_01_12",
+      "sha256": "30882d8f002192bf4e0540aeeec7c790e99e557b4aefe679333209b2ed747a29",
+      "size": 16094
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_13",
+      "path": "bundles/honor_background/honor_bg_style_01_13",
+      "sha256": "7faf4b55e944ebd2e3afde51dffae194d7522410dbb13033d538dcb3cd29efba",
+      "size": 14733
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_14",
+      "path": "bundles/honor_background/honor_bg_style_01_14",
+      "sha256": "0a3d68c8d5f65b93fbcd04623d97cb1367c21572d63bf1f301826bca58daa886",
+      "size": 16367
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_15",
+      "path": "bundles/honor_background/honor_bg_style_01_15",
+      "sha256": "b3fddade7021645f38221400962e1d6150babc082e51df6c017596e5a9e0ce5d",
+      "size": 15809
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_16",
+      "path": "bundles/honor_background/honor_bg_style_01_16",
+      "sha256": "99ea9a49fbd82476780299bd9b4d858b1f2b01fe742f0e5c90366e367eb8e894",
+      "size": 15132
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_17",
+      "path": "bundles/honor_background/honor_bg_style_01_17",
+      "sha256": "405ea4b8aaf11c3c3bfdff1d4f3ac3e5c5d83248cf7bf7840e7cc0661584c39f",
+      "size": 16467
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_18",
+      "path": "bundles/honor_background/honor_bg_style_01_18",
+      "sha256": "e2e2f4f7c056c6907aadf2552dd8b325c594c7fa4383e442d479f9a7aa51399a",
+      "size": 15316
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_19",
+      "path": "bundles/honor_background/honor_bg_style_01_19",
+      "sha256": "24b7e0e7e9b2422c31b91176578b04743681291f207be05516c9544136cddad9",
+      "size": 16731
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_20",
+      "path": "bundles/honor_background/honor_bg_style_01_20",
+      "sha256": "51077dd46d61c978c6cc2d4ab8568b8fb52f84caee84f54b6d44ec15631c02cf",
+      "size": 16513
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_21",
+      "path": "bundles/honor_background/honor_bg_style_01_21",
+      "sha256": "d6d796fb5ac81c6ec4224304a3c4c12ab2993ff852f5d5446d8f5ef08109bdf6",
+      "size": 18266
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_22",
+      "path": "bundles/honor_background/honor_bg_style_01_22",
+      "sha256": "b67e39edbd2f28e8bda6ff0566415562325fdb9339df64537746d22d9ee7deb2",
+      "size": 15821
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_23",
+      "path": "bundles/honor_background/honor_bg_style_01_23",
+      "sha256": "7b34525284733f7dd60aaa3669c29ba9db1d4a1b586163c8225fba87c2ad96fe",
+      "size": 15844
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_24",
+      "path": "bundles/honor_background/honor_bg_style_01_24",
+      "sha256": "f0335db87500825d11d86dc56f397f220ebc35c84692265ac00cb9fcaf8cd317",
+      "size": 15678
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_25",
+      "path": "bundles/honor_background/honor_bg_style_01_25",
+      "sha256": "a1510e63381bcff5f4bf2da6a724937ffd46a326edf5608e1b638e90879c7c31",
+      "size": 17465
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_01_26",
+      "path": "bundles/honor_background/honor_bg_style_01_26",
+      "sha256": "5b0c0599ae9417fb49eb5aae8c3b288f87555a9b3c51857538a62d3bd7ec4b01",
+      "size": 17406
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_01",
+      "path": "bundles/honor_background/honor_bg_style_02_01",
+      "sha256": "f5c6f11926d85be096303eef17d510f89f0cae0722886335327246258fc75071",
+      "size": 15124
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_02",
+      "path": "bundles/honor_background/honor_bg_style_02_02",
+      "sha256": "03fc0b065bdbaaa4c02f44d70dcab22565a9f24353b703a8d1965d972abdf97a",
+      "size": 17086
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_03",
+      "path": "bundles/honor_background/honor_bg_style_02_03",
+      "sha256": "977d99620a3d7016c3e007f3e4522a4bf2c8909a3abe6c14f1101cf08f9bb1bf",
+      "size": 16417
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_04",
+      "path": "bundles/honor_background/honor_bg_style_02_04",
+      "sha256": "fe9a00d61535e632ccddccde4ba42cc0a5e95307670798c3cd3fdf69ab00a2dc",
+      "size": 16059
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_05",
+      "path": "bundles/honor_background/honor_bg_style_02_05",
+      "sha256": "d1c460622ed717d36a8620f2190143e26276f175a1f5f61d6f7af779dec9d434",
+      "size": 14666
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_06",
+      "path": "bundles/honor_background/honor_bg_style_02_06",
+      "sha256": "8e49b816ed90dc45e92055598c0dd780fadc46bb8b787425f43924bedd1e6908",
+      "size": 14376
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_07",
+      "path": "bundles/honor_background/honor_bg_style_02_07",
+      "sha256": "8bde23a04c9f2b1f41c8691cbfba77603a035007262acc7ef7d4387cc0dbe3dc",
+      "size": 15564
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_08",
+      "path": "bundles/honor_background/honor_bg_style_02_08",
+      "sha256": "9b0e5e3b599bf25a454799bcf9b92ff57d23be977e6797f5a34027fe61382a82",
+      "size": 15327
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_09",
+      "path": "bundles/honor_background/honor_bg_style_02_09",
+      "sha256": "36d1749adfbad1205ee6e2c9cdb2579252476ea3aca312d31773a0d54936f20a",
+      "size": 15654
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_10",
+      "path": "bundles/honor_background/honor_bg_style_02_10",
+      "sha256": "813bc6ed1e2f3986167d630b7f773d50c20d88c3e35565512a601b59911d1777",
+      "size": 15579
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_11",
+      "path": "bundles/honor_background/honor_bg_style_02_11",
+      "sha256": "d3e582ca906085cc8619c806701d5771b92af45b8695f4a1047643f703d11701",
+      "size": 15608
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_12",
+      "path": "bundles/honor_background/honor_bg_style_02_12",
+      "sha256": "3d9783c4e13c785bac9525d6b0aab158495e3daf268435e05d2266aa7997cbb4",
+      "size": 16320
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_13",
+      "path": "bundles/honor_background/honor_bg_style_02_13",
+      "sha256": "9b9b3bdbb324ee5f973382837179bc32ad94039e56b56ae66a06bad0d5860dbe",
+      "size": 12105
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_14",
+      "path": "bundles/honor_background/honor_bg_style_02_14",
+      "sha256": "a60d0156ea040acf343e38021ada4311564f5aceb601f6963527928f713e19f5",
+      "size": 16294
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_15",
+      "path": "bundles/honor_background/honor_bg_style_02_15",
+      "sha256": "77d5f3bbf52b11baf4a262264f22557362aaa484a07431b783d29802cb895b7a",
+      "size": 16014
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_16",
+      "path": "bundles/honor_background/honor_bg_style_02_16",
+      "sha256": "916ef4d8dcf4823e30e4c200a34c29a1af64848ff34897770643083ed123906e",
+      "size": 14986
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_17",
+      "path": "bundles/honor_background/honor_bg_style_02_17",
+      "sha256": "a66f35286b7b84c2fae7011e2cc42265938b614b3a4f8d8d83e0691586c31e8a",
+      "size": 16363
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_18",
+      "path": "bundles/honor_background/honor_bg_style_02_18",
+      "sha256": "24d03440d3762ed235f07f909c2644ba85caae5bad0e132e72eaf442ee5581e1",
+      "size": 15327
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_19",
+      "path": "bundles/honor_background/honor_bg_style_02_19",
+      "sha256": "fd7237b7efac0ea5e4d5cd29dda67fab6b993552fb52d5f43e8f0051588df4d4",
+      "size": 15699
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_20",
+      "path": "bundles/honor_background/honor_bg_style_02_20",
+      "sha256": "c6367a3c7d663f29e855b3b517e4c7a9a8b7ad2d8afa65d67d9be82123cc7917",
+      "size": 15905
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_21",
+      "path": "bundles/honor_background/honor_bg_style_02_21",
+      "sha256": "eaffa64a069827e7b93747539b65ac8652611a3b3f9733acaf594609123571fa",
+      "size": 17457
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_22",
+      "path": "bundles/honor_background/honor_bg_style_02_22",
+      "sha256": "fd0ef004ae21eef3b8945858365b42f4d13b2b13e2e5264372197c4aaab0c32c",
+      "size": 14599
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_23",
+      "path": "bundles/honor_background/honor_bg_style_02_23",
+      "sha256": "9d947140fbefb74e887cf29704f0c9e2db445d46105bc6a49e946e3606a50d35",
+      "size": 14999
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_24",
+      "path": "bundles/honor_background/honor_bg_style_02_24",
+      "sha256": "4f08614120bd14c0eb54648d95f0b79258df2d2a642a8420f5da47c55946a9e9",
+      "size": 14640
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_25",
+      "path": "bundles/honor_background/honor_bg_style_02_25",
+      "sha256": "e6755423b9a751099e97242d444e6ad40f650cd3a21b857ac8943640c4c65e2d",
+      "size": 16447
+    },
+    {
+      "bundleName": "honor_background/honor_bg_style_02_26",
+      "path": "bundles/honor_background/honor_bg_style_02_26",
+      "sha256": "332a04dd4921c10374fee37ebc82ef61168aa5911e8b5bb7a409a4291d9554a0",
+      "size": 16439
+    }
+  ],
+  "bundleBytes": 812678
 }
