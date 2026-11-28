@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-honor-background",
+  "kind": "honor_background",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-honor-background/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-honor-background/",
+  "status": "ready"
+}
